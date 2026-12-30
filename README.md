@@ -64,5 +64,116 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sunsy Travel eSIM is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://sunsy.app/
+Sunsy Travel eSIM provides travel eSIM plans covering over 200 countries, offering mobile data without roaming fees. Users can purchase plans directly from the website or via the iOS and Android apps, with no account required. The service emphasizes simplicity, instant activation, and transparent pricing, catering to travelers seeking reliable connectivity abroad.
+
+**Areas:** Travel · eSIM · Mobile Data · Prepaid · International Roaming
+
+## Sunsy Travel eSIM on APIs.io
+
+Everything profiled for Sunsy Travel eSIM is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sunsy-app/](https://apis.io/providers/sunsy-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Sunsy Travel eSIM Buy API](https://apis.io/apis/sunsy-app/sunsy-app-buy-api/) — The Buy API from Sunsy Travel eSIM, for buy.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Sunsy Travel eSIM Agentic Access](https://apis.io/agentic-access/sunsy-app/sunsy-app-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sunsy Travel eSIM API Rules](https://apis.io/rules/sunsy-app/sunsy-app-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sunsy Travel eSIM Domain Security](https://apis.io/security/sunsy-app/sunsy-app-domain-security/)
+- [Sunsy Travel eSIM Vulnerability Disclosure](https://apis.io/security/sunsy-app/sunsy-app-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sunsy.app/)
+- [Documentation](https://mcp.sunsy.app/docs)
+- [Support](https://sunsy.app/help)
+- [Terms of service](https://sunsy.app/terms)
+- [Privacy policy](https://sunsy.app/privacy)
+
+## API Evangelist rating
+
+**Kin Score 36.5** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 50.1 |
+| Contract governance | 65.5 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 14.0 |
+| Access clarity | 17.0 |
+
+**Agent readiness 31.7** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | documented (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 23.7** — Telecommunications
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sunsy-app/](https://apis.io/providers/sunsy-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sunsy Travel eSIM: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sunsy-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
